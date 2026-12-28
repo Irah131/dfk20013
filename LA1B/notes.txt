@@ -1,0 +1,20 @@
+LA1B NOTES - My development environment
+Name / class: NUR ZAHIRAH BINTI SAFIAN / DIT2H
+
+1. Software and its purpose
+VS Code                 : To write and edit my HTML code
+Live Server (extension) : To run my page on a local server and reload it automatically
+Browser + DevTools      : To view my page and check errors in Console and Network
+Bootstrap CSS + JS      : CSS gives ready-made styles, JS makes components like collapse work
+Bootstrap Icons         : To use ready-made icons in my page
+
+2. Double-click vs Live Server
+Double-click address    : file:///
+Live Server address     : http://127.0.0.1:5500/index.html
+Reloads by itself       : Yes, Live Server reloads the page when I save my file
+
+3. CDN vs local copy
+CDN bootstrap.min.css blocked, my page looked : Plain, no colours and no Bootstrap style
+Local css/bootstrap.min.css, my page looked   : Styled again, same as before with colours
+One good point of a CDN                       : No need to download files, just paste the link
+One good point of a local copy                : Works without internet because the file is in my folder
